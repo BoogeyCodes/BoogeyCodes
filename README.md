@@ -60,7 +60,7 @@ A suite for reviewing AI coding agents — the workflow of rating, ranking and v
 | [**AgentScore**](https://github.com/BoogeyCodes/agentscore) | Web app to rate three agent runs on a 10-dimension rubric, rank them, and export the review | React, TypeScript |
 | [**agentrubric**](https://github.com/BoogeyCodes/agentrubric) | Agent-evaluation **platform**: score & rank runs against a 10-dimension rubric, a web dashboard, a REST API, and a cross-evaluation agent leaderboard | Python, FastAPI, SQLite, Docker |
 | [**runtrace**](https://github.com/BoogeyCodes/runtrace) | Normalise heterogeneous agent run transcripts into one schema **and a browser run-comparison dashboard**: metrics table, side-by-side bars, and shared-file detection | TypeScript, Vite, Docker |
-| [**patchkit**](https://github.com/BoogeyCodes/patchkit) | Parse, summarise and apply the unified diffs agents produce | Python |
+| [**patchkit**](https://github.com/BoogeyCodes/patchkit) | Parse, summarise and apply unified diffs **and a web diff viewer**: rendered hunks with line numbers, a diffstat, and a dry-run apply that checks the patch fits | Python, FastAPI, Docker |
 | [**sandrun**](https://github.com/BoogeyCodes/sandrun) | Sandbox-execution **service**: run agent work against tests (local or Docker), a web dashboard, a REST API, and pass-rate tracking across runs | Python, FastAPI, SQLite, Docker |
 | [**difflens**](https://github.com/BoogeyCodes/difflens) | Multi-run diff library **and DiffLens**, an interactive browser app: per-agent side-by-side diffs, divergence badges, filters and a summary bar | TypeScript, Vite, Docker |
 
@@ -77,7 +77,7 @@ A suite for reviewing AI coding agents — the workflow of rating, ranking and v
 | [**shortlink-api**](https://github.com/BoogeyCodes/shortlink-api) | Production-shaped URL shortener: CQRS slices, validation pipeline, RFC 7807 errors, integration tests | ASP.NET Core 8 Minimal API, MediatR, FluentValidation, EF Core, Serilog, xUnit, Docker |
 | [**statemachine**](https://github.com/BoogeyCodes/statemachine) | A declarative finite state machine **and Flowforge**, a workflow engine + dashboard: JSON-defined workflows, durable guarded instances, an SVG diagram per instance, and a REST API | Python, FastAPI, SQLite, Docker |
 | [**expreval**](https://github.com/BoogeyCodes/expreval) | Safe arithmetic expression evaluator (shunting-yard, no `eval`) **and a web calculator + function plotter**: variable bindings, a function palette, and an inline-SVG curve | Python, FastAPI, Docker |
-| [**globlite**](https://github.com/BoogeyCodes/globlite) | Glob matcher (`*`, `**`, `?`, classes, braces) compiled to RegExp | TypeScript, tsup, Vitest |
+| [**globlite**](https://github.com/BoogeyCodes/globlite) | Glob matcher (`*`, `**`, `?`, classes, braces) compiled to RegExp **and an interactive playground**: live path matching, the compiled RegExp, brace expansion and negation | TypeScript, Vite, Docker |
 | [**tinycsv**](https://github.com/BoogeyCodes/tinycsv) | RFC 4180 CSV parser and stringifier with object mapping | TypeScript, tsup, Vitest |
 | [**Outcome**](https://github.com/BoogeyCodes/outcome) | Result and Option functional types: Map, Bind, Match | C# / .NET 8, xUnit |
 | [**tabulate**](https://github.com/BoogeyCodes/tabulate) | Render CSV/TSV as aligned ASCII/Unicode-box/Markdown/HTML tables (CLI) **and Tabulate Studio**, an ASP.NET Core web app + JSON API with live preview | C# / .NET 8, ASP.NET Core, Docker |
